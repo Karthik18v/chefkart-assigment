@@ -1,0 +1,702 @@
+[
+  {
+    "id": 1,
+    "name": "Paneer Tikka",
+    "description": "Grilled paneer cubes marinated in yogurt and spices.",
+    "image": "https://i.ibb.co/mVFMjRSF/dish1-Image.png",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Paneer", "quantity": "200g" },
+      { "name": "Yogurt", "quantity": "1/2 cup" },
+      { "name": "Spices", "quantity": "2 tbsp" },
+      { "name": "Lemon", "quantity": "1" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Veg Manchurian",
+    "description": "Deep-fried vegetable balls tossed in a spicy sauce.",
+    "image": "https://i.ibb.co/gQZTgh2/dish2-Image.png",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Cabbage", "quantity": "1 cup" },
+      { "name": "Carrot", "quantity": "1/2 cup" },
+      { "name": "Capsicum", "quantity": "1/2 cup" },
+      { "name": "Cornflour", "quantity": "3 tbsp" }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Aloo Tikki",
+    "description": "Spiced mashed potato patties shallow fried to golden perfection.",
+    "image": "https://i.ibb.co/fVZrfFsJ/dish3-Image.png",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Potatoes", "quantity": "3 medium" },
+      { "name": "Green chilies", "quantity": "2" },
+      { "name": "Coriander leaves", "quantity": "1/4 cup" },
+      { "name": "Breadcrumbs", "quantity": "1/2 cup" }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Hara Bhara Kabab",
+    "description": "Spinach and peas patties with aromatic herbs and spices.",
+    "image": "https://i.ibb.co/mVFMjRSF/dish1-Image.png",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Spinach", "quantity": "1 cup" },
+      { "name": "Green peas", "quantity": "1/2 cup" },
+      { "name": "Paneer", "quantity": "100g" },
+      { "name": "Garam masala", "quantity": "1 tsp" }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Corn Chaat",
+    "description": "Sweet corn mixed with spices and tangy dressing.",
+    "image": "https://i.ibb.co/gQZTgh2/dish2-Image.png",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Corn kernels", "quantity": "1 cup" },
+      { "name": "Lemon juice", "quantity": "2 tbsp" },
+      { "name": "Chaat masala", "quantity": "1 tsp" },
+      { "name": "Coriander", "quantity": "1 tbsp" }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Chicken Tikka",
+    "description": "Grilled chicken pieces marinated with spices and hung curd.",
+    "image": "https://i.ibb.co/fVZrfFsJ/dish3-Image.png",
+    "mealType": "STARTER",
+    "type": "NON-VEG",
+    "ingredients": [
+      { "name": "Chicken", "quantity": "250g" },
+      { "name": "Yogurt", "quantity": "1/2 cup" },
+      { "name": "Garlic paste", "quantity": "1 tbsp" },
+      { "name": "Garam masala", "quantity": "1 tsp" }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Mutton Seekh Kebab",
+    "description": "Spiced minced mutton skewered and grilled to perfection.",
+    "image": "https://i.ibb.co/mVFMjRSF/dish1-Image.png",
+    "mealType": "STARTER",
+    "type": "NON-VEG",
+    "ingredients": [
+      { "name": "Minced mutton", "quantity": "250g" },
+      { "name": "Onion", "quantity": "1 small" },
+      { "name": "Green chilies", "quantity": "2" },
+      { "name": "Ginger garlic paste", "quantity": "1 tbsp" }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Fish Fry",
+    "description": "Spiced fish fillets shallow fried till crispy.",
+    "image": "https://i.ibb.co/gQZTgh2/dish2-Image.png",
+    "mealType": "STARTER",
+    "type": "NON-VEG",
+    "ingredients": [
+      { "name": "Fish fillets", "quantity": "200g" },
+      { "name": "Turmeric", "quantity": "1/2 tsp" },
+      { "name": "Red chili powder", "quantity": "1 tsp" },
+      { "name": "Rice flour", "quantity": "2 tbsp" }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Prawn Masala",
+    "description": "Prawns cooked in a spicy and tangy gravy.",
+    "image": "https://i.ibb.co/fVZrfFsJ/dish3-Image.png",
+    "mealType": "STARTER",
+    "type": "NON-VEG",
+    "ingredients": [
+      { "name": "Prawns", "quantity": "200g" },
+      { "name": "Tomatoes", "quantity": "1 cup" },
+      { "name": "Garlic paste", "quantity": "1 tbsp" },
+      { "name": "Coriander powder", "quantity": "1 tsp" }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Chicken Lollipop",
+    "description": "Chicken wings fried with a tangy and spicy sauce.",
+    "image": "https://i.ibb.co/mVFMjRSF/dish1-Image.png",
+    "mealType": "STARTER",
+    "type": "NON-VEG",
+    "ingredients": [
+      { "name": "Chicken wings", "quantity": "250g" },
+      { "name": "Cornflour", "quantity": "2 tbsp" },
+      { "name": "Chili sauce", "quantity": "2 tbsp" },
+      { "name": "Ginger garlic paste", "quantity": "1 tbsp" }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Kadhai Paneer",
+    "description": "Paneer cubes in spicy onion gravy with onions and capsicum cubes.",
+    "image": "https://i.ibb.co/gQZTgh2/dish2-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Paneer", "quantity": "200g" },
+      { "name": "Onion", "quantity": "2 large" },
+      { "name": "Capsicum", "quantity": "1 large" },
+      { "name": "Tomato puree", "quantity": "1 cup" }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Dal Tadka",
+    "description": "Yellow lentils tempered with ghee, cumin, and garlic.",
+    "image": "https://i.ibb.co/fVZrfFsJ/dish3-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Yellow lentils", "quantity": "1 cup" },
+      { "name": "Ghee", "quantity": "1 tbsp" },
+      { "name": "Garlic", "quantity": "3 cloves" },
+      { "name": "Cumin seeds", "quantity": "1 tsp" }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Chole Masala",
+    "description": "Chickpeas simmered in rich and spicy gravy.",
+    "image": "https://i.ibb.co/mVFMjRSF/dish1-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Chickpeas", "quantity": "1 cup" },
+      { "name": "Onion", "quantity": "1 large" },
+      { "name": "Tomato puree", "quantity": "1 cup" },
+      { "name": "Garam masala", "quantity": "1 tsp" }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Paneer Butter Masala",
+    "description": "Paneer cubes in creamy tomato-based gravy with butter and cream.",
+    "image": "https://i.ibb.co/gQZTgh2/dish2-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Paneer", "quantity": "200g" },
+      { "name": "Butter", "quantity": "2 tbsp" },
+      { "name": "Cream", "quantity": "1/4 cup" },
+      { "name": "Tomato puree", "quantity": "1 cup" }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Vegetable Biryani",
+    "description": "Aromatic basmati rice cooked with mixed vegetables and spices.",
+    "image": "https://i.ibb.co/fVZrfFsJ/dish3-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Basmati rice", "quantity": "1 cup" },
+      { "name": "Mixed vegetables", "quantity": "1 cup" },
+      { "name": "Biryani masala", "quantity": "1 tbsp" },
+      { "name": "Yogurt", "quantity": "2 tbsp" }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Butter Chicken",
+    "description": "Tender chicken cooked in a rich and creamy tomato gravy.",
+    "image": "https://i.ibb.co/mVFMjRSF/dish1-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "NON-VEG",
+    "ingredients": [
+      { "name": "Chicken", "quantity": "250g" },
+      { "name": "Butter", "quantity": "2 tbsp" },
+      { "name": "Cream", "quantity": "1/4 cup" },
+      { "name": "Tomato puree", "quantity": "1 cup" }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Chicken Biryani",
+    "description": "Fragrant rice layered with chicken and aromatic spices.",
+    "image": "https://i.ibb.co/gQZTgh2/dish2-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "NON-VEG",
+    "ingredients": [
+      { "name": "Basmati rice", "quantity": "1 cup" },
+      { "name": "Chicken", "quantity": "200g" },
+      { "name": "Biryani masala", "quantity": "1 tbsp" },
+      { "name": "Yogurt", "quantity": "2 tbsp" }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Fish Curry",
+    "description": "Fresh fish cooked in tangy coconut and spice gravy.",
+    "image": "https://i.ibb.co/fVZrfFsJ/dish3-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "NON-VEG",
+    "ingredients": [
+      { "name": "Fish", "quantity": "200g" },
+      { "name": "Coconut milk", "quantity": "1 cup" },
+      { "name": "Turmeric", "quantity": "1/2 tsp" },
+      { "name": "Chili powder", "quantity": "1 tsp" }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Mutton Rogan Josh",
+    "description": "Slow-cooked mutton in rich, aromatic gravy.",
+    "image": "https://i.ibb.co/mVFMjRSF/dish1-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "NON-VEG",
+    "ingredients": [
+      { "name": "Mutton", "quantity": "250g" },
+      { "name": "Yogurt", "quantity": "1/4 cup" },
+      { "name": "Garam masala", "quantity": "1 tsp" },
+      { "name": "Onion", "quantity": "1 small" }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Egg Curry",
+    "description": "Boiled eggs cooked in spicy onion-tomato gravy.",
+    "image": "https://i.ibb.co/gQZTgh2/dish2-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "NON-VEG",
+    "ingredients": [
+      { "name": "Eggs", "quantity": "4" },
+      { "name": "Onion", "quantity": "1 large" },
+      { "name": "Tomato puree", "quantity": "1 cup" },
+      { "name": "Coriander powder", "quantity": "1 tsp" }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Gulab Jamun",
+    "description": "Soft milk-based dumplings soaked in sugar syrup.",
+    "image": "https://i.ibb.co/fVZrfFsJ/dish3-Image.png",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Milk powder", "quantity": "1 cup" },
+      { "name": "Flour", "quantity": "2 tbsp" },
+      { "name": "Ghee", "quantity": "2 tbsp" },
+      { "name": "Sugar syrup", "quantity": "1 cup" }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Rasmalai",
+    "description": "Soft cheese discs soaked in sweetened milk with saffron.",
+    "image": "https://i.ibb.co/mVFMjRSF/dish1-Image.png",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Paneer", "quantity": "200g" },
+      { "name": "Milk", "quantity": "2 cups" },
+      { "name": "Sugar", "quantity": "1/2 cup" },
+      { "name": "Saffron", "quantity": "a pinch" }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Kheer",
+    "description": "Rice pudding flavored with cardamom and nuts.",
+    "image": "https://i.ibb.co/gQZTgh2/dish2-Image.png",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Rice", "quantity": "1/2 cup" },
+      { "name": "Milk", "quantity": "4 cups" },
+      { "name": "Sugar", "quantity": "1/2 cup" },
+      { "name": "Cardamom", "quantity": "1/4 tsp" }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Jalebi",
+    "description": "Crispy, syrup-soaked spirals made from fermented batter.",
+    "image": "https://i.ibb.co/fVZrfFsJ/dish3-Image.png",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Flour", "quantity": "1 cup" },
+      { "name": "Yogurt", "quantity": "1/4 cup" },
+      { "name": "Sugar", "quantity": "1 cup" },
+      { "name": "Saffron", "quantity": "a pinch" }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Chocolate Brownie",
+    "description": "Rich and fudgy chocolate dessert squares.",
+    "image": "https://i.ibb.co/mVFMjRSF/dish1-Image.png",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Chocolate", "quantity": "100g" },
+      { "name": "Butter", "quantity": "100g" },
+      { "name": "Sugar", "quantity": "1/2 cup" },
+      { "name": "Flour", "quantity": "1/2 cup" }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Veg Spring Roll",
+    "description": "Crispy rolls stuffed with mixed vegetables.",
+    "image": "https://i.ibb.co/gQZTgh2/dish2-Image.png",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Cabbage", "quantity": "1/2 cup" },
+      { "name": "Carrot", "quantity": "1/2 cup" },
+      { "name": "Capsicum", "quantity": "1/2 cup" },
+      { "name": "Spring roll wrappers", "quantity": "6" }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Cheese Garlic Bread",
+    "description": "Bread slices topped with garlic butter and melted cheese.",
+    "image": "https://i.ibb.co/fVZrfFsJ/dish3-Image.png",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Bread slices", "quantity": "6" },
+      { "name": "Butter", "quantity": "2 tbsp" },
+      { "name": "Garlic", "quantity": "2 cloves" },
+      { "name": "Cheese", "quantity": "1/2 cup" }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Chicken 65",
+    "description": "Deep-fried spicy chicken bites, popular South Indian starter.",
+    "image": "https://i.ibb.co/mVFMjRSF/dish1-Image.png",
+    "mealType": "STARTER",
+    "type": "NON-VEG",
+    "ingredients": [
+      { "name": "Chicken", "quantity": "250g" },
+      { "name": "Red chili powder", "quantity": "1 tsp" },
+      { "name": "Yogurt", "quantity": "2 tbsp" },
+      { "name": "Garlic paste", "quantity": "1 tsp" }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Mushroom Masala",
+    "description": "Mushrooms cooked in spicy onion-tomato gravy.",
+    "image": "https://i.ibb.co/gQZTgh2/dish2-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Mushrooms", "quantity": "200g" },
+      { "name": "Onion", "quantity": "1 large" },
+      { "name": "Tomato puree", "quantity": "1 cup" },
+      { "name": "Garam masala", "quantity": "1 tsp" }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Egg Fried Rice",
+    "description": "Stir-fried rice with eggs, vegetables, and soy sauce.",
+    "image": "https://i.ibb.co/fVZrfFsJ/dish3-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "NON-VEG",
+    "ingredients": [
+      { "name": "Rice", "quantity": "1 cup" },
+      { "name": "Eggs", "quantity": "2" },
+      { "name": "Carrot", "quantity": "1/2 cup" },
+      { "name": "Soy sauce", "quantity": "2 tbsp" }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Veg Hakka Noodles",
+    "description": "Stir-fried noodles with mixed vegetables and sauces.",
+    "image": "https://i.ibb.co/mVFMjRSF/dish1-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Noodles", "quantity": "1 cup" },
+      { "name": "Carrot", "quantity": "1/2 cup" },
+      { "name": "Cabbage", "quantity": "1/2 cup" },
+      { "name": "Soy sauce", "quantity": "2 tbsp" }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Chili Chicken",
+    "description": "Spicy chicken stir-fry with chili sauce and peppers.",
+    "image": "https://i.ibb.co/gQZTgh2/dish2-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "NON-VEG",
+    "ingredients": [
+      { "name": "Chicken", "quantity": "250g" },
+      { "name": "Green chili", "quantity": "2" },
+      { "name": "Soy sauce", "quantity": "2 tbsp" },
+      { "name": "Garlic paste", "quantity": "1 tsp" }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Malai Kofta",
+    "description": "Deep-fried vegetable balls in creamy gravy.",
+    "image": "https://i.ibb.co/fVZrfFsJ/dish3-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Paneer", "quantity": "100g" },
+      { "name": "Potatoes", "quantity": "100g" },
+      { "name": "Cream", "quantity": "1/4 cup" },
+      { "name": "Tomato puree", "quantity": "1 cup" }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Rava Idli",
+    "description": "Steamed savory cakes made from semolina and yogurt.",
+    "image": "https://i.ibb.co/mVFMjRSF/dish1-Image.png",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Rava", "quantity": "1 cup" },
+      { "name": "Yogurt", "quantity": "1/2 cup" },
+      { "name": "Baking soda", "quantity": "1/2 tsp" },
+      { "name": "Water", "quantity": "1/2 cup" }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Masala Dosa",
+    "description": "Crispy rice crepe filled with spiced potato mixture.",
+    "image": "https://i.ibb.co/gQZTgh2/dish2-Image.png",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Rice", "quantity": "1 cup" },
+      { "name": "Urad dal", "quantity": "1/4 cup" },
+      { "name": "Potatoes", "quantity": "2 medium" },
+      { "name": "Chili powder", "quantity": "1 tsp" }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Prawn Fry",
+    "description": "Marinated prawns shallow fried with spices.",
+    "image": "https://i.ibb.co/fVZrfFsJ/dish3-Image.png",
+    "mealType": "STARTER",
+    "type": "NON-VEG",
+    "ingredients": [
+      { "name": "Prawns", "quantity": "200g" },
+      { "name": "Turmeric", "quantity": "1/2 tsp" },
+      { "name": "Red chili powder", "quantity": "1 tsp" },
+      { "name": "Curry leaves", "quantity": "5-6" }
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Veg Pulao",
+    "description": "Aromatic rice cooked with vegetables and mild spices.",
+    "image": "https://i.ibb.co/mVFMjRSF/dish1-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Basmati rice", "quantity": "1 cup" },
+      { "name": "Mixed vegetables", "quantity": "1 cup" },
+      { "name": "Ghee", "quantity": "1 tbsp" },
+      { "name": "Whole spices", "quantity": "1 tsp" }
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Chicken Curry",
+    "description": "Classic chicken cooked in flavorful onion-tomato gravy.",
+    "image": "https://i.ibb.co/gQZTgh2/dish2-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "NON-VEG",
+    "ingredients": [
+      { "name": "Chicken", "quantity": "250g" },
+      { "name": "Onion", "quantity": "1 large" },
+      { "name": "Tomato puree", "quantity": "1 cup" },
+      { "name": "Ginger garlic paste", "quantity": "1 tbsp" }
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Vegetable Korma",
+    "description": "Mixed vegetables cooked in creamy coconut gravy.",
+    "image": "https://i.ibb.co/fVZrfFsJ/dish3-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Mixed vegetables", "quantity": "1 cup" },
+      { "name": "Coconut milk", "quantity": "1 cup" },
+      { "name": "Cashew nuts", "quantity": "10" },
+      { "name": "Garam masala", "quantity": "1 tsp" }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Mutton Biryani",
+    "description": "Layered basmati rice with spiced mutton, cooked to perfection.",
+    "image": "https://i.ibb.co/mVFMjRSF/dish1-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "NON-VEG",
+    "ingredients": [
+      { "name": "Basmati rice", "quantity": "1 cup" },
+      { "name": "Mutton", "quantity": "250g" },
+      { "name": "Biryani masala", "quantity": "1 tbsp" },
+      { "name": "Yogurt", "quantity": "2 tbsp" }
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Lassi",
+    "description": "Refreshing yogurt-based drink flavored with sugar or fruits.",
+    "image": "https://i.ibb.co/gQZTgh2/dish2-Image.png",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Yogurt", "quantity": "1 cup" },
+      { "name": "Sugar", "quantity": "2 tbsp" },
+      { "name": "Cardamom", "quantity": "1/4 tsp" },
+      { "name": "Ice cubes", "quantity": "4" }
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Falooda",
+    "description": "Sweet cold dessert drink with vermicelli, milk, and syrup.",
+    "image": "https://i.ibb.co/fVZrfFsJ/dish3-Image.png",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Vermicelli", "quantity": "2 tbsp" },
+      { "name": "Milk", "quantity": "1 cup" },
+      { "name": "Rose syrup", "quantity": "2 tbsp" },
+      { "name": "Basil seeds", "quantity": "1 tsp" }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Carrot Halwa",
+    "description": "Grated carrot cooked with milk, sugar, and ghee.",
+    "image": "https://i.ibb.co/mVFMjRSF/dish1-Image.png",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Carrots", "quantity": "2 cups" },
+      { "name": "Milk", "quantity": "1 cup" },
+      { "name": "Ghee", "quantity": "2 tbsp" },
+      { "name": "Sugar", "quantity": "1/2 cup" }
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Rasgulla",
+    "description": "Soft spongy cheese balls soaked in sugar syrup.",
+    "image": "https://i.ibb.co/gQZTgh2/dish2-Image.png",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Paneer", "quantity": "200g" },
+      { "name": "Sugar", "quantity": "1 cup" },
+      { "name": "Water", "quantity": "1 cup" },
+      { "name": "Cardamom", "quantity": "1/4 tsp" }
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Moong Dal Halwa",
+    "description": "Sweet dessert made from yellow lentils, ghee, and sugar.",
+    "image": "https://i.ibb.co/fVZrfFsJ/dish3-Image.png",
+    "mealType": "DESSERT",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Moong dal", "quantity": "1 cup" },
+      { "name": "Ghee", "quantity": "3 tbsp" },
+      { "name": "Sugar", "quantity": "1/2 cup" },
+      { "name": "Cardamom", "quantity": "1/4 tsp" }
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Papdi Chaat",
+    "description": "Crispy wafers with spiced potatoes, yogurt, and chutneys.",
+    "image": "https://i.ibb.co/mVFMjRSF/dish1-Image.png",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Papdi", "quantity": "10" },
+      { "name": "Boiled potatoes", "quantity": "1 cup" },
+      { "name": "Yogurt", "quantity": "1/2 cup" },
+      { "name": "Chutneys", "quantity": "2 tbsp" }
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Veg Cutlet",
+    "description": "Pan-fried spiced vegetable patties coated with breadcrumbs.",
+    "image": "https://i.ibb.co/gQZTgh2/dish2-Image.png",
+    "mealType": "STARTER",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Potatoes", "quantity": "2" },
+      { "name": "Carrot", "quantity": "1" },
+      { "name": "Bread crumbs", "quantity": "1/2 cup" },
+      { "name": "Spices", "quantity": "1 tsp" }
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Chicken Seekh Kebab",
+    "description": "Minced chicken skewers flavored with aromatic spices and grilled.",
+    "image": "https://i.ibb.co/fVZrfFsJ/dish3-Image.png",
+    "mealType": "STARTER",
+    "type": "NON-VEG",
+    "ingredients": [
+      { "name": "Minced chicken", "quantity": "250g" },
+      { "name": "Onion", "quantity": "1 small" },
+      { "name": "Green chilies", "quantity": "2" },
+      { "name": "Ginger garlic paste", "quantity": "1 tbsp" }
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Egg Curry Masala",
+    "description": "Hard-boiled eggs in spicy tomato-onion gravy.",
+    "image": "https://i.ibb.co/mVFMjRSF/dish1-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "NON-VEG",
+    "ingredients": [
+      { "name": "Eggs", "quantity": "4" },
+      { "name": "Onion", "quantity": "1 large" },
+      { "name": "Tomato puree", "quantity": "1 cup" },
+      { "name": "Garam masala", "quantity": "1 tsp" }
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Paneer Tandoori",
+    "description": "Paneer cubes marinated in spices and grilled in tandoor or oven.",
+    "image": "https://i.ibb.co/gQZTgh2/dish2-Image.png",
+    "mealType": "MAIN COURSE",
+    "type": "VEG",
+    "ingredients": [
+      { "name": "Paneer", "quantity": "200g" },
+      { "name": "Yogurt", "quantity": "1/2 cup" },
+      { "name": "Tandoori masala", "quantity": "1 tbsp" },
+      { "name": "Lemon juice", "quantity": "1 tbsp" }
+    ]
+  }
+]
